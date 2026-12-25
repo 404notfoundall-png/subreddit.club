@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url><loc>https://subreddit.club/</loc><changefreq>hourly</changefreq><priority>1.0</priority></url>
+<url><loc>https://subreddit.club/about.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://subreddit.club/contact.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://subreddit.club/privacy.html</loc><changefreq>monthly</changefreq><priority>0.3</priority></url>
+<url><loc>https://subreddit.club/dmca.html</loc><changefreq>monthly</changefreq><priority>0.3</priority></url>
+<url><loc>https://subreddit.club/terms.html</loc><changefreq>monthly</changefreq><priority>0.3</priority></url>
+</urlset>
